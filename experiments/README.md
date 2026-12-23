@@ -16,5 +16,5 @@ Python FI experiment results.
 Check coverage, evidence hashes and admission agreement:
 
 ```sh
-cargo test -p kamimusuhi-runtime --test experiment_dispositions
+python3 scripts/verify_dispositions.py
 ```
